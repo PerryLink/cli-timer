@@ -1,0 +1,8 @@
+# CLI Timer 运行依赖
+# 项目：cli-timer (Project-080)
+# 最低 Python 版本：3.10
+
+click>=8.0.0
+rich>=13.0.0
+pynput>=1.7.0
+colorama>=0.4.0

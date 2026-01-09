@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cli-timer"
+version = "0.1.0"
+description = "A terminal countdown timer for developers who want fast reminders without leaving the CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{name = "PerryLink", email = "novelnexusai@outlook.com"}]
+keywords = [
+  "cli-timer",
+  "countdown-timer",
+  "terminal-timer",
+  "python-cli",
+  "developer-productivity",
+  "pomodoro-timer"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Topic :: Utilities",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Operating System :: OS Independent",
+  "Environment :: Console"
+]
+dependencies = [
+  "click>=8.0.0",
+  "rich>=13.0.0",
+  "pynput>=1.7.0",
+  "colorama>=0.4.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/PerryLink/cli-timer"
+Repository = "https://github.com/PerryLink/cli-timer"
+Issues = "https://github.com/PerryLink/cli-timer/issues"
+Documentation = "https://github.com/PerryLink/cli-timer#readme"
+
+[project.scripts]
+cli-timer = "cli_timer.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
