@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and usage discussions
+    url: https://github.com/PerryLink/cli-timer/discussions
+    about: Ask questions, share ideas, or discuss how to use cli-timer in your workflow.
+  - name: Security or private collaboration contact
+    url: mailto:novelnexusai@outlook.com
+    about: Contact PerryLink for responsible disclosure or commercial collaboration.
