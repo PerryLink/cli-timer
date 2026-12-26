@@ -22,7 +22,7 @@ A terminal countdown timer for developers who want quick focus and reminder work
 ## Quick Start
 
 ```bash
-pip install cli-timer
+pip install git+https://github.com/PerryLink/cli-timer.git
 cli-timer 25m
 ```
 
@@ -90,7 +90,7 @@ Apache License 2.0
 ## Quick Start
 
 ```bash
-pip install cli-timer
+pip install git+https://github.com/PerryLink/cli-timer.git
 cli-timer 25m
 ```
 
